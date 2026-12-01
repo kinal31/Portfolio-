@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="3MTrade screenshot placeholder">
+  <rect width="1200" height="630" fill="#E8D2B5"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="#F2E4CF" stroke="#590907" stroke-opacity="0.2" stroke-width="3"/>
+  <rect x="40" y="40" width="240" height="550" fill="#590907" opacity="0.9"/>
+  <rect x="72" y="88" width="176" height="20" rx="10" fill="#E8D2B5" opacity="0.9"/>
+  <rect x="72" y="140" width="176" height="20" rx="10" fill="#E8D2B5" opacity="0.5"/>
+  <rect x="72" y="192" width="176" height="20" rx="10" fill="#E8D2B5" opacity="0.5"/>
+  <rect x="72" y="244" width="176" height="20" rx="10" fill="#E8D2B5" opacity="0.5"/>
+  <rect x="320" y="88" width="800" height="48" rx="12" fill="#A5A79B" opacity="0.5"/>
+  <rect x="320" y="168" width="250" height="160" rx="16" fill="#A5A79B" opacity="0.35"/>
+  <rect x="595" y="168" width="250" height="160" rx="16" fill="#A5A79B" opacity="0.35"/>
+  <rect x="870" y="168" width="250" height="160" rx="16" fill="#A5A79B" opacity="0.35"/>
+  <rect x="320" y="360" width="800" height="196" rx="16" fill="#A5A79B" opacity="0.25"/>
+  <text x="720" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#590907">📦 3MTrade SPA</text>
+  <text x="720" y="525" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#590907" fill-opacity="0.7">Screenshot placeholder — 1200×630</text>
+</svg>
