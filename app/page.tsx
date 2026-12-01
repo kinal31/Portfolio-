@@ -87,8 +87,8 @@ export default function HomePage() {
           <Reveal delay={0.1} className="order-first md:order-last">
             <div className="relative mx-auto aspect-square w-56 overflow-hidden rounded-3xl border-[3px] border-card shadow-warm sm:w-72 md:w-full md:max-w-sm">
               <Image
-                src="/images/headshot.svg"
-                alt="Professional headshot of Kinal Kotheeya (placeholder)"
+                src="/images/headshot.png"
+                alt="Professional headshot of Kinal Kotheeya"
                 fill
                 priority
                 sizes="(max-width: 768px) 224px, 384px"

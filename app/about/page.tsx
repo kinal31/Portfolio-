@@ -70,8 +70,8 @@ export default function AboutPage() {
         <Reveal delay={0.1}>
           <div className="relative mx-auto aspect-square w-56 overflow-hidden rounded-3xl border-[3px] border-card shadow-warm md:sticky md:top-24 md:w-full">
             <Image
-              src="/images/headshot.svg"
-              alt="Professional headshot of Kinal Kotheeya (placeholder)"
+              src="/images/headshot.png"
+              alt="Professional headshot of Kinal Kotheeya"
               fill
               sizes="(max-width: 768px) 224px, 384px"
               className="object-cover"

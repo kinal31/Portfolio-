@@ -76,6 +76,8 @@ export const projects: Project[] = [
       "Pixel-perfect UI from Figma with a consistent, responsive design system.",
       "Modular component architecture with Redux Toolkit, Context API and TanStack Query for state and data.",
       "Feature delivery aligned directly with founder-defined product goals.",
+      "Active in daily scrum, keeping progress and blockers visible to the team.",
+      "Managed complex state across the product, keeping data flows predictable and UI behavior consistent."
     ],
     links: [{ label: "Screenshots", href: null }],
     image: "/images/project-juicelabs.svg",

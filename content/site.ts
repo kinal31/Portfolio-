@@ -20,7 +20,7 @@ export const site = {
   jobTitle: "Frontend Engineer (React.js)",
   locale: "en_IN",
   primaryCta: { label: "View my work", href: "/projects" },
-  secondaryCta: { label: "Download resume", href: "/resume.pdf" },
+  secondaryCta: { label: "Download resume", href: "/Kinal Kotheeya Frontend Engineer.pdf" },
 } as const;
 
 export const nav = [
@@ -43,12 +43,12 @@ export const socials = {
 } as const;
 
 export const heroStats = [
-  { label: "Experience", value: "2+ years", detail: "Oct 2024 – Present" },
+  { label: "Experience", value: "2+ years", detail: "Oct 2024 – Nov 2024" },
   { label: "Client products shipped", value: "2", detail: "JuiceLabs AI, 3MTrade" },
   { label: "Core modules on 3MTrade", value: "5+", detail: "Enterprise SPA" },
   {
     label: "Main stack",
-    value: "React · TS",
+    value: "React JS · Frontend",
     detail: "Redux Toolkit · Tailwind/MUI",
   },
 ] as const;
